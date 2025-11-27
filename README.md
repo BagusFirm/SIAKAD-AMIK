@@ -1,0 +1,2 @@
+# SIAKAD-AMIK
+Sistem Akademik AMIK PURNAMA NIAGA
